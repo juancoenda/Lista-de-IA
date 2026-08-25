@@ -21,3 +21,5 @@
 @@||huggingface.co^
 @@||cohere.ai^
 @@||pi.ai^
+@@||edx.org^
+@@||github.com^
