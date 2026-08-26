@@ -1,8 +1,27 @@
-@@||chat.openai.com^
+# Lista blanca personalizada para AdGuard Home
+
+# ChatGPT / OpenAI
 @@||openai.com^
-@@||api.openai.com^
-@@||claude.ai^
+@@||chatgpt.com^
+@@||oaistatic.com^
+@@||oaiusercontent.com^
+@@||oaistatsig.com^
+@@||openaiapi-site.azureedge.net^
+@@||livekit.cloud^
+@@||arkoselabs.com^
+@@||challenges.cloudflare.com^
+@@||workos.com^
+@@||workoscdn.com^
+@@||intercom.io^
+@@||intercomcdn.com^
+
+# Claude / Anthropic
 @@||anthropic.com^
+@@||claude.ai^
+@@||claude.com^
+@@||claudeusercontent.com^
+
+# Otras IA
 @@||gemini.google.com^
 @@||bard.google.com^
 @@||deepmind.google^
@@ -21,5 +40,9 @@
 @@||huggingface.co^
 @@||cohere.ai^
 @@||pi.ai^
+
+# Educación
 @@||edx.org^
+
+# GitHub
 @@||github.com^
